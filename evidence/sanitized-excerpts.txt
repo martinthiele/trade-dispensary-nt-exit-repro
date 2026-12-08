@@ -1,0 +1,314 @@
+Sanitized selected evidence; see evidence/README.md for provenance and redaction.
+All dates: 2026-12-08; local time: America/New_York (UTC-05:00).
+
+log.20261208.00002.en.txt:41
+2026-12-08 16:52:43:532|1|32|Order='[ID-001]/Sim101' Name='Entry' New state='Filled' Instrument='MNQ DEC26' Action='Buy' Limit price=26676 Stop price=0 Quantity=1 Type='Limit' Time in force=GTC Oco='' Filled=1 Fill price=26675.5 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:52
+2026-12-08 16:52:43:784|1|32|Order='[ID-002]/Sim102' Name='' New state='Accepted' Instrument='MNQ DEC26' Action='Buy' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:53
+2026-12-08 16:52:43:785|1|32|Order='[ID-002]/Sim102' Name='' New state='Working' Instrument='MNQ DEC26' Action='Buy' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:54
+2026-12-08 16:52:43:792|1|32|Order='[ID-002]/Sim102' Name='' New state='Filled' Instrument='MNQ DEC26' Action='Buy' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=1 Fill price=26676 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:63
+2026-12-08 16:52:44:254|1|32|Order='[ID-003]/Sim102' Name='' New state='Accepted' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=26665.5 Quantity=1 Type='Stop Market' Time in force=DAY Oco='[ID-004]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:64
+2026-12-08 16:52:44:314|1|32|Order='[ID-005]/Sim102' Name='' New state='Accepted' Instrument='MNQ DEC26' Action='Sell' Limit price=26690.5 Stop price=0 Quantity=1 Type='Limit' Time in force=DAY Oco='[ID-004]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:65
+2026-12-08 16:52:44:314|1|32|Order='[ID-005]/Sim102' Name='' New state='Working' Instrument='MNQ DEC26' Action='Sell' Limit price=26690.5 Stop price=0 Quantity=1 Type='Limit' Time in force=DAY Oco='[ID-004]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:67
+2026-12-08 16:53:52:248|1|32|Order='[ID-006]/Sim101' Name='Target1' New state='Cancel submitted' Instrument='MNQ DEC26' Action='Sell' Limit price=26690.5 Stop price=0 Quantity=1 Type='Limit' Time in force=GTC Oco='[ID-007]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:68
+2026-12-08 16:53:52:253|1|32|Order='[ID-008]/Sim101' Name='Stop1' New state='Cancel submitted' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=26665.5 Quantity=1 Type='Stop Market' Time in force=GTC Oco='[ID-007]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:69
+2026-12-08 16:53:52:358|1|32|Order='[ID-008]/Sim101' Name='Stop1' New state='Cancelled' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=26665.5 Quantity=1 Type='Stop Market' Time in force=GTC Oco='[ID-007]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:70
+2026-12-08 16:53:52:367|1|32|Order='[ID-006]/Sim101' Name='Target1' New state='Cancelled' Instrument='MNQ DEC26' Action='Sell' Limit price=26690.5 Stop price=0 Quantity=1 Type='Limit' Time in force=GTC Oco='[ID-007]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:74
+2026-12-08 16:53:52:506|1|32|Order='[ID-009]/Sim101' Name='Close' New state='Filled' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=1 Fill price=26679 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:76
+2026-12-08 16:53:52:511|1|64|Instrument='MNQ DEC26' Account='Sim101' Average price=0 Quantity=0 Market position=Flat Operation=Remove
+
+log.20261208.00002.en.txt:78
+2026-12-08 16:53:52:566|1|32|Order='[ID-005]/Sim102' Name='' New state='Cancel submitted' Instrument='MNQ DEC26' Action='Sell' Limit price=26690.5 Stop price=0 Quantity=1 Type='Limit' Time in force=DAY Oco='[ID-004]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:79
+2026-12-08 16:53:52:567|1|32|Order='[ID-003]/Sim102' Name='' New state='Cancel submitted' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=26665.5 Quantity=1 Type='Stop Market' Time in force=DAY Oco='[ID-004]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:81
+2026-12-08 16:53:52:580|1|32|Order='[ID-010]/Sim102' Name='TD close' New state='Rejected' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=0 Fill price=0 Error='Unable to submit order' Native error='Order '[ID-010]' can't be submitted: Exceeds account's maximum position quantity.'
+
+log.20261208.00002.en.txt:83
+2026-12-08 16:53:52:676|1|32|Order='[ID-005]/Sim102' Name='' New state='Cancelled' Instrument='MNQ DEC26' Action='Sell' Limit price=26690.5 Stop price=0 Quantity=1 Type='Limit' Time in force=DAY Oco='[ID-004]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:84
+2026-12-08 16:53:52:677|1|32|Order='[ID-003]/Sim102' Name='' New state='Cancelled' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=26665.5 Quantity=1 Type='Stop Market' Time in force=DAY Oco='[ID-004]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:87
+2026-12-08 16:55:02:844|1|32|Order='[ID-011]/Sim102' Name='Close' New state='Accepted' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:88
+2026-12-08 16:55:02:844|1|32|Order='[ID-011]/Sim102' Name='Close' New state='Working' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:89
+2026-12-08 16:55:02:853|1|32|Order='[ID-011]/Sim102' Name='Close' New state='Filled' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=1 Fill price=26677.25 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:91
+2026-12-08 16:55:02:853|1|64|Instrument='MNQ DEC26' Account='Sim102' Average price=0 Quantity=0 Market position=Flat Operation=Remove
+
+log.20261208.00002.en.txt:102
+2026-12-08 17:24:01:461|1|32|Order='[ID-012]/Sim101' Name='Entry' New state='Filled' Instrument='MNQ DEC26' Action='Buy' Limit price=26684 Stop price=0 Quantity=1 Type='Limit' Time in force=GTC Oco='' Filled=1 Fill price=26684 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:113
+2026-12-08 17:24:01:676|1|32|Order='[ID-013]/Sim102' Name='' New state='Accepted' Instrument='MNQ DEC26' Action='Buy' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:114
+2026-12-08 17:24:01:676|1|32|Order='[ID-013]/Sim102' Name='' New state='Working' Instrument='MNQ DEC26' Action='Buy' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:115
+2026-12-08 17:24:01:682|1|32|Order='[ID-013]/Sim102' Name='' New state='Filled' Instrument='MNQ DEC26' Action='Buy' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=1 Fill price=26684 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:124
+2026-12-08 17:24:02:158|1|32|Order='[ID-014]/Sim102' Name='' New state='Accepted' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=26674 Quantity=1 Type='Stop Market' Time in force=DAY Oco='[ID-015]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:125
+2026-12-08 17:24:02:221|1|32|Order='[ID-016]/Sim102' Name='' New state='Accepted' Instrument='MNQ DEC26' Action='Sell' Limit price=26699 Stop price=0 Quantity=1 Type='Limit' Time in force=DAY Oco='[ID-015]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:126
+2026-12-08 17:24:02:221|1|32|Order='[ID-016]/Sim102' Name='' New state='Working' Instrument='MNQ DEC26' Action='Sell' Limit price=26699 Stop price=0 Quantity=1 Type='Limit' Time in force=DAY Oco='[ID-015]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:128
+2026-12-08 17:24:39:269|1|32|Order='[ID-017]/Sim101' Name='Target1' New state='Cancel submitted' Instrument='MNQ DEC26' Action='Sell' Limit price=26699 Stop price=0 Quantity=1 Type='Limit' Time in force=GTC Oco='[ID-018]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:129
+2026-12-08 17:24:39:269|1|32|Order='[ID-019]/Sim101' Name='Stop1' New state='Cancel submitted' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=26674 Quantity=1 Type='Stop Market' Time in force=GTC Oco='[ID-018]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:130
+2026-12-08 17:24:39:374|1|32|Order='[ID-019]/Sim101' Name='Stop1' New state='Cancelled' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=26674 Quantity=1 Type='Stop Market' Time in force=GTC Oco='[ID-018]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:131
+2026-12-08 17:24:39:374|1|32|Order='[ID-017]/Sim101' Name='Target1' New state='Cancelled' Instrument='MNQ DEC26' Action='Sell' Limit price=26699 Stop price=0 Quantity=1 Type='Limit' Time in force=GTC Oco='[ID-018]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:135
+2026-12-08 17:24:39:492|1|32|Order='[ID-020]/Sim101' Name='Close' New state='Filled' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=1 Fill price=26685 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:137
+2026-12-08 17:24:39:493|1|64|Instrument='MNQ DEC26' Account='Sim101' Average price=0 Quantity=0 Market position=Flat Operation=Remove
+
+log.20261208.00002.en.txt:139
+2026-12-08 17:24:39:559|1|32|Order='[ID-016]/Sim102' Name='' New state='Cancel submitted' Instrument='MNQ DEC26' Action='Sell' Limit price=26699 Stop price=0 Quantity=1 Type='Limit' Time in force=DAY Oco='[ID-015]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:140
+2026-12-08 17:24:39:559|1|32|Order='[ID-014]/Sim102' Name='' New state='Cancel submitted' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=26674 Quantity=1 Type='Stop Market' Time in force=DAY Oco='[ID-015]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:142
+2026-12-08 17:24:39:563|1|32|Order='[ID-021]/Sim102' Name='TD close' New state='Rejected' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=0 Fill price=0 Error='Unable to submit order' Native error='Order '[ID-021]' can't be submitted: Exceeds account's maximum position quantity.'
+
+log.20261208.00002.en.txt:144
+2026-12-08 17:24:39:680|1|32|Order='[ID-016]/Sim102' Name='' New state='Cancelled' Instrument='MNQ DEC26' Action='Sell' Limit price=26699 Stop price=0 Quantity=1 Type='Limit' Time in force=DAY Oco='[ID-015]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:145
+2026-12-08 17:24:39:681|1|32|Order='[ID-014]/Sim102' Name='' New state='Cancelled' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=26674 Quantity=1 Type='Stop Market' Time in force=DAY Oco='[ID-015]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:148
+2026-12-08 17:25:43:131|1|32|Order='[ID-022]/Sim102' Name='Close' New state='Accepted' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:149
+2026-12-08 17:25:43:132|1|32|Order='[ID-022]/Sim102' Name='Close' New state='Working' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:150
+2026-12-08 17:25:43:141|1|32|Order='[ID-022]/Sim102' Name='Close' New state='Filled' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=1 Fill price=26686.75 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:152
+2026-12-08 17:25:43:141|1|64|Instrument='MNQ DEC26' Account='Sim102' Average price=0 Quantity=0 Market position=Flat Operation=Remove
+
+log.20261208.00002.en.txt:157
+2026-12-08 17:26:18:363|1|32|Order='[ID-023]/Sim101' Name='Entry' New state='Filled' Instrument='MNQ DEC26' Action='Buy' Limit price=26687 Stop price=0 Quantity=1 Type='Limit' Time in force=GTC Oco='' Filled=1 Fill price=26687 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:168
+2026-12-08 17:26:18:581|1|32|Order='[ID-024]/Sim102' Name='' New state='Accepted' Instrument='MNQ DEC26' Action='Buy' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:169
+2026-12-08 17:26:18:581|1|32|Order='[ID-024]/Sim102' Name='' New state='Working' Instrument='MNQ DEC26' Action='Buy' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:170
+2026-12-08 17:26:18:587|1|32|Order='[ID-024]/Sim102' Name='' New state='Filled' Instrument='MNQ DEC26' Action='Buy' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=1 Fill price=26687.25 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:179
+2026-12-08 17:26:19:061|1|32|Order='[ID-025]/Sim102' Name='' New state='Accepted' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=26677 Quantity=1 Type='Stop Market' Time in force=DAY Oco='[ID-026]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:180
+2026-12-08 17:26:19:115|1|32|Order='[ID-027]/Sim102' Name='' New state='Accepted' Instrument='MNQ DEC26' Action='Sell' Limit price=26702 Stop price=0 Quantity=1 Type='Limit' Time in force=DAY Oco='[ID-026]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:181
+2026-12-08 17:26:19:116|1|32|Order='[ID-027]/Sim102' Name='' New state='Working' Instrument='MNQ DEC26' Action='Sell' Limit price=26702 Stop price=0 Quantity=1 Type='Limit' Time in force=DAY Oco='[ID-026]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:183
+2026-12-08 17:26:45:703|1|32|Order='[ID-028]/Sim101' Name='Target1' New state='Cancel submitted' Instrument='MNQ DEC26' Action='Sell' Limit price=26702 Stop price=0 Quantity=1 Type='Limit' Time in force=GTC Oco='[ID-029]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:184
+2026-12-08 17:26:45:703|1|32|Order='[ID-030]/Sim101' Name='Stop1' New state='Cancel submitted' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=26677 Quantity=1 Type='Stop Market' Time in force=GTC Oco='[ID-029]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:185
+2026-12-08 17:26:45:817|1|32|Order='[ID-028]/Sim101' Name='Target1' New state='Cancelled' Instrument='MNQ DEC26' Action='Sell' Limit price=26702 Stop price=0 Quantity=1 Type='Limit' Time in force=GTC Oco='[ID-029]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:186
+2026-12-08 17:26:45:817|1|32|Order='[ID-030]/Sim101' Name='Stop1' New state='Cancelled' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=26677 Quantity=1 Type='Stop Market' Time in force=GTC Oco='[ID-029]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:190
+2026-12-08 17:26:45:961|1|32|Order='[ID-031]/Sim101' Name='Close' New state='Filled' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=1 Fill price=26687.75 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:192
+2026-12-08 17:26:45:961|1|64|Instrument='MNQ DEC26' Account='Sim101' Average price=0 Quantity=0 Market position=Flat Operation=Remove
+
+log.20261208.00002.en.txt:194
+2026-12-08 17:26:46:010|1|32|Order='[ID-027]/Sim102' Name='' New state='Cancel submitted' Instrument='MNQ DEC26' Action='Sell' Limit price=26702 Stop price=0 Quantity=1 Type='Limit' Time in force=DAY Oco='[ID-026]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:195
+2026-12-08 17:26:46:010|1|32|Order='[ID-025]/Sim102' Name='' New state='Cancel submitted' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=26677 Quantity=1 Type='Stop Market' Time in force=DAY Oco='[ID-026]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:197
+2026-12-08 17:26:46:036|1|32|Order='[ID-032]/Sim102' Name='TD close' New state='Rejected' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=0 Fill price=0 Error='Unable to submit order' Native error='Order '[ID-032]' can't be submitted: Exceeds account's maximum position quantity.'
+
+log.20261208.00002.en.txt:199
+2026-12-08 17:26:46:121|1|32|Order='[ID-027]/Sim102' Name='' New state='Cancelled' Instrument='MNQ DEC26' Action='Sell' Limit price=26702 Stop price=0 Quantity=1 Type='Limit' Time in force=DAY Oco='[ID-026]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:200
+2026-12-08 17:26:46:122|1|32|Order='[ID-025]/Sim102' Name='' New state='Cancelled' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=26677 Quantity=1 Type='Stop Market' Time in force=DAY Oco='[ID-026]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:203
+2026-12-08 17:27:17:123|1|32|Order='[ID-033]/Sim102' Name='Close' New state='Accepted' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:204
+2026-12-08 17:27:17:124|1|32|Order='[ID-033]/Sim102' Name='Close' New state='Working' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:205
+2026-12-08 17:27:17:130|1|32|Order='[ID-033]/Sim102' Name='Close' New state='Filled' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=1 Fill price=26688 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:207
+2026-12-08 17:27:17:130|1|64|Instrument='MNQ DEC26' Account='Sim102' Average price=0 Quantity=0 Market position=Flat Operation=Remove
+
+log.20261208.00002.en.txt:212
+2026-12-08 17:27:36:610|1|32|Order='[ID-034]/Sim101' Name='Entry' New state='Filled' Instrument='MNQ DEC26' Action='Buy' Limit price=26686 Stop price=0 Quantity=1 Type='Limit' Time in force=GTC Oco='' Filled=1 Fill price=26686 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:223
+2026-12-08 17:27:36:817|1|32|Order='[ID-035]/Sim102' Name='' New state='Accepted' Instrument='MNQ DEC26' Action='Buy' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:224
+2026-12-08 17:27:36:817|1|32|Order='[ID-035]/Sim102' Name='' New state='Working' Instrument='MNQ DEC26' Action='Buy' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:225
+2026-12-08 17:27:36:827|1|32|Order='[ID-035]/Sim102' Name='' New state='Filled' Instrument='MNQ DEC26' Action='Buy' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=1 Fill price=26686 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:234
+2026-12-08 17:27:37:311|1|32|Order='[ID-036]/Sim102' Name='' New state='Accepted' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=26676 Quantity=1 Type='Stop Market' Time in force=DAY Oco='[ID-037]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:235
+2026-12-08 17:27:37:361|1|32|Order='[ID-038]/Sim102' Name='' New state='Accepted' Instrument='MNQ DEC26' Action='Sell' Limit price=26701 Stop price=0 Quantity=1 Type='Limit' Time in force=DAY Oco='[ID-037]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:236
+2026-12-08 17:27:37:362|1|32|Order='[ID-038]/Sim102' Name='' New state='Working' Instrument='MNQ DEC26' Action='Sell' Limit price=26701 Stop price=0 Quantity=1 Type='Limit' Time in force=DAY Oco='[ID-037]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:238
+2026-12-08 17:28:08:859|1|32|Order='[ID-039]/Sim101' Name='Target1' New state='Cancel submitted' Instrument='MNQ DEC26' Action='Sell' Limit price=26701 Stop price=0 Quantity=1 Type='Limit' Time in force=GTC Oco='[ID-040]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:239
+2026-12-08 17:28:08:859|1|32|Order='[ID-041]/Sim101' Name='Stop1' New state='Cancel submitted' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=26676 Quantity=1 Type='Stop Market' Time in force=GTC Oco='[ID-040]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:240
+2026-12-08 17:28:08:967|1|32|Order='[ID-041]/Sim101' Name='Stop1' New state='Cancelled' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=26676 Quantity=1 Type='Stop Market' Time in force=GTC Oco='[ID-040]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:241
+2026-12-08 17:28:08:967|1|32|Order='[ID-039]/Sim101' Name='Target1' New state='Cancelled' Instrument='MNQ DEC26' Action='Sell' Limit price=26701 Stop price=0 Quantity=1 Type='Limit' Time in force=GTC Oco='[ID-040]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:245
+2026-12-08 17:28:09:103|1|32|Order='[ID-042]/Sim101' Name='Close' New state='Filled' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=1 Fill price=26685 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:247
+2026-12-08 17:28:09:103|1|64|Instrument='MNQ DEC26' Account='Sim101' Average price=0 Quantity=0 Market position=Flat Operation=Remove
+
+log.20261208.00002.en.txt:249
+2026-12-08 17:28:09:151|1|32|Order='[ID-038]/Sim102' Name='' New state='Cancel submitted' Instrument='MNQ DEC26' Action='Sell' Limit price=26701 Stop price=0 Quantity=1 Type='Limit' Time in force=DAY Oco='[ID-037]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:250
+2026-12-08 17:28:09:151|1|32|Order='[ID-036]/Sim102' Name='' New state='Cancel submitted' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=26676 Quantity=1 Type='Stop Market' Time in force=DAY Oco='[ID-037]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:251
+2026-12-08 17:28:09:154|1|32|Order='[ID-043]/Sim102' Name='TD close' New state='Rejected' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=0 Fill price=0 Error='Unable to submit order' Native error='Order '[ID-043]' can't be submitted: Exceeds account's maximum position quantity.'
+
+log.20261208.00002.en.txt:254
+2026-12-08 17:28:09:274|1|32|Order='[ID-038]/Sim102' Name='' New state='Cancelled' Instrument='MNQ DEC26' Action='Sell' Limit price=26701 Stop price=0 Quantity=1 Type='Limit' Time in force=DAY Oco='[ID-037]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:255
+2026-12-08 17:28:09:274|1|32|Order='[ID-036]/Sim102' Name='' New state='Cancelled' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=26676 Quantity=1 Type='Stop Market' Time in force=DAY Oco='[ID-037]' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:258
+2026-12-08 17:28:42:562|1|32|Order='[ID-044]/Sim102' Name='Close' New state='Accepted' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:259
+2026-12-08 17:28:42:563|1|32|Order='[ID-044]/Sim102' Name='Close' New state='Working' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=0 Fill price=0 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:260
+2026-12-08 17:28:42:569|1|32|Order='[ID-044]/Sim102' Name='Close' New state='Filled' Instrument='MNQ DEC26' Action='Sell' Limit price=0 Stop price=0 Quantity=1 Type='Market' Time in force=DAY Oco='' Filled=1 Fill price=26687.25 Error='No error' Native error=''
+
+log.20261208.00002.en.txt:262
+2026-12-08 17:28:42:570|1|64|Instrument='MNQ DEC26' Account='Sim102' Average price=0 Quantity=0 Market position=Flat Operation=Remove
+
+trade_dispensary.log:2218
+2026-12-08 16:52:44.098 - WARNING - [services.trade_processor] MODIFY SKIP: no open position mapping found for DEST_SIM MNQ 12-26
+
+trade_dispensary.log:2223
+2026-12-08 16:52:44.190 - INFO - [services.trade_processor]     MAPPING SAVED: buy MNQ 12-26 DEST_SIM vol=1.00 | src_pos=[ID-001] dest_pos=[MANAGED-001] comment='-'
+
+trade_dispensary.log:2247
+2026-12-08 16:53:52.567 - INFO - [services.trade_processor]     MAPPING CLOSED: id=1 buy MNQ 12-26 vol=1.0 @ ?
+
+trade_dispensary.log:2252
+2026-12-08 16:53:52.615 - INFO - [platforms.ninjatrader] NT CLOSE Sim102 MNQ 12-26: OK|Closed MNQ 12-26 - 1 contract(s), now flat
+
+trade_dispensary.log:2342
+2026-12-08 17:24:02.001 - WARNING - [services.trade_processor] MODIFY SKIP: no open position mapping found for DEST_SIM MNQ 12-26
+
+trade_dispensary.log:2347
+2026-12-08 17:24:02.094 - INFO - [services.trade_processor]     MAPPING SAVED: buy MNQ 12-26 DEST_SIM vol=1.00 | src_pos=[ID-012] dest_pos=[MANAGED-002] comment='-'
+
+trade_dispensary.log:2371
+2026-12-08 17:24:39.569 - INFO - [services.trade_processor]     MAPPING CLOSED: id=2 buy MNQ 12-26 vol=1.0 @ ?
+
+trade_dispensary.log:2376
+2026-12-08 17:24:39.614 - INFO - [platforms.ninjatrader] NT CLOSE Sim102 MNQ 12-26: OK|Closed MNQ 12-26 - 1 contract(s), now flat
+
+trade_dispensary.log:2402
+2026-12-08 17:26:18.918 - WARNING - [services.trade_processor] MODIFY SKIP: no open position mapping found for DEST_SIM MNQ 12-26
+
+trade_dispensary.log:2407
+2026-12-08 17:26:18.989 - INFO - [services.trade_processor]     MAPPING SAVED: buy MNQ 12-26 DEST_SIM vol=1.00 | src_pos=[ID-023] dest_pos=[MANAGED-003] comment='-'
+
+trade_dispensary.log:2430
+2026-12-08 17:26:46.012 - INFO - [services.trade_processor]     MAPPING CLOSED: id=3 buy MNQ 12-26 vol=1.0 @ ?
+
+trade_dispensary.log:2435
+2026-12-08 17:26:46.060 - INFO - [platforms.ninjatrader] NT CLOSE Sim102 MNQ 12-26: OK|Closed MNQ 12-26 - 1 contract(s), now flat
+
+trade_dispensary.log:2460
+2026-12-08 17:27:37.157 - WARNING - [services.trade_processor] MODIFY SKIP: no open position mapping found for DEST_SIM MNQ 12-26
+
+trade_dispensary.log:2465
+2026-12-08 17:27:37.239 - INFO - [services.trade_processor]     MAPPING SAVED: buy MNQ 12-26 DEST_SIM vol=1.00 | src_pos=[ID-034] dest_pos=[MANAGED-004] comment='-'
+
+trade_dispensary.log:2487
+2026-12-08 17:28:09.156 - INFO - [services.trade_processor]     MAPPING CLOSED: id=4 buy MNQ 12-26 vol=1.0 @ ?
+
+trade_dispensary.log:2492
+2026-12-08 17:28:09.205 - INFO - [platforms.ninjatrader] NT CLOSE Sim102 MNQ 12-26: OK|Closed MNQ 12-26 - 1 contract(s), now flat

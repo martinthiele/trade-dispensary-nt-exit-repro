@@ -1,0 +1,18 @@
+# Keep this documentation-only package free of runtime/private artifacts.
+.env
+.env.*
+*.log
+*.zip
+*.exe
+*.dll
+*.db
+*.db-*
+*.sqlite*
+*.xml
+*.key
+*.pem
+raw/
+raw-logs/
+private/
+credentials/
+__pycache__/
