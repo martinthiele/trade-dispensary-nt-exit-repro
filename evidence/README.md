@@ -3,8 +3,8 @@
 The accompanying [sanitized excerpts](sanitized-excerpts.txt) are selected from the local NT and TD logs for the four observed simulation runs on 2026-12-08.
 
 Original sources:
-- `log.20261208.00002.en.txt` — NinjaTrader native order and position events.
-- `trade_dispensary.log` — TD mapping lifecycle, MODIFY handling and Add-On responses.
+- `log.20261208.00002.en.txt` â€” NinjaTrader native order and position events.
+- `trade_dispensary.log` â€” TD mapping lifecycle, MODIFY handling and Add-On responses.
 
 Each excerpt retains the original filename and 1-based line number. Timestamps, quantities, prices, order states and error/response wording are preserved. NT uses a colon before milliseconds; TD uses a period. Both logs use the same local time, America/New_York.
 
@@ -31,3 +31,10 @@ Private source snapshot SHA-256 values (for provenance, not vendor release verif
 
 - `log.20261209.00001.txt`: `38324f9b66aacfb40c866b652b4af80eb7e2a99c5c5bc810b518b3772917661e`
 - `trade_dispensary.log`: `2c8bee01b05386a6d9a77339722ffd6a7df569df4e59fed0f21f82fff7de761b`
+
+## Second 4.65.2 repeat
+
+[retest-4.65.2-repeat-2-excerpts.txt](retest-4.65.2-repeat-2-excerpts.txt) covers the second five-run session at 14:16-14:23 ET, with 271 selected lines. Same filenames, redaction rules and local timezone; line numbers refer to the larger snapshots retained after this repeat. Placeholder numbering is local to the file. Raw data stays private. Snapshot SHA-256 values:
+
+- `log.20261209.00001.txt`: `9d6762f66d130c6ba7615720b596c38813d9aa77ace07701ddfa3b3b816f32ca`
+- `trade_dispensary.log`: `2fff3f39067a10cdc16c47d095af47b3206945bea39ae015276f5d0967fae3cd`

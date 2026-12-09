@@ -2,7 +2,9 @@
 
 These are proposed acceptance checks, not completed tests or an implementation prescription. Vendor guidance is needed on the supported close path.
 
-**Latest status, December 9:** On **4.65.2 / 8.4**, all four baseline copied closes and a fifth diagnostic close filled on their first attempt. Initial source-level protection still failed: ten extra stop/target orders rejected, and distinct source prices did not reach the destination until a later edit. Later individual stop and target edits passed on one trade. Rejected-close reporting/recovery, shorts, triggered exits and partial exits remain untested. See [latest retest](RETEST-4.65.2.md).
+**Second repeat:** The same four baseline cases and distinct-level case were repeated at 14:16-14:23 ET with unchanged results: 10/10 first-attempt closes across both rounds, initial distinct-level copying failed twice. [Repeat evidence](RETEST-4.65.2.md#second-complete-repeat-december-9-at-1416-1423-et).
+
+**Latest-build status, December 9:** On **4.65.2 / 8.4**, all four baseline copied closes and a fifth diagnostic close filled on their first attempt. Initial source-level protection still failed: ten extra stop/target orders rejected, and distinct source prices did not reach the destination until a later edit. Later individual stop and target edits passed on one trade. Rejected-close reporting/recovery, shorts, triggered exits and partial exits remain untested. See [latest retest](RETEST-4.65.2.md).
 
 **Retest status:** Four further long manual-close runs on 4.64.2 / 8.2 did not meet acceptance: all first closes were rejected; one retry recovered, three required native cleanup, and all four UI exits remained OK. See [the retest evidence](RETEST-4.64.2.md). The additional cases below remain untested unless explicitly documented there.
 

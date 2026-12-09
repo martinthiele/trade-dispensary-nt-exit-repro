@@ -70,3 +70,33 @@ Both accounts flat; all **50** test orders terminal: **20 Filled, 20 Cancelled, 
 Raw logs and a database copy are retained privately. [Sanitized excerpts](evidence/retest-4.65.2-excerpts.txt) preserve original line references; [provenance](evidence/README.md) describes redaction.
 
 Next acceptance check: repeated initial distinct-level copying without rejected extra legs or stale fallback prices. Failed/unknown closes, shorts, triggered stop/target exits, partial exits, breakeven, disconnect recovery and larger quantities remain untested. The improvement supports further sim testing, not unattended or funded rollout.
+
+## Second complete repeat, December 9 at 14:16-14:23 ET
+
+At the user's request, the same four baseline long manual-close cases and one distinct-level case were repeated without a software change. Add-On 8.4, only the synthetic feed, disabled unrelated strategies, fixed one MNQ, and native Sim102 limits 1/1 were rechecked. Source limits were filled without repricing or market fallback. Copying was disabled between completed cases.
+
+**The result was unchanged: five first-attempt copied closes passed, and all five initial source-protection updates produced two rejected extra legs.** No exit retry or independent cleanup was needed. The original destination fallback pairs remained accepted/working.
+
+| Repeat run | Sim101 entry | Sim102 entry | Sim101 close | Sim102 copied close |
+|---|---|---|---|---|
+| 1 | 14:16:49.452 @ 26579.00 | 14:16:49.646 @ 26579.25 | 14:17:30.366 @ 26578.25 | 14:17:30.645 @ 26578.25 |
+| 2 | 14:18:01.168 @ 26579.00 | 14:18:01.365 @ 26579.00 | 14:18:35.789 @ 26580.25 | 14:18:36.064 @ 26580.25 |
+| 3 | 14:18:57.295 @ 26579.50 | 14:18:57.486 @ 26579.75 | 14:19:32.094 @ 26578.25 | 14:19:32.366 @ 26578.25 |
+| 4 | 14:20:13.676 @ 26578.25 | 14:20:13.861 @ 26578.25 | 14:20:47.712 @ 26578.75 | 14:20:47.985 @ 26578.50 |
+| 5 | 14:21:40.919 @ 26578.25 | 14:21:41.112 @ 26578.25 | 14:22:58.360 @ 26579.00 | 14:22:58.624 @ 26579.00 |
+
+The fifth repeat again exposed different initial levels:
+
+| Stage | Source stop / target | Destination accepted stop / working target |
+|---|---|---|
+| Initial | 26566.25 / 26598.25 | **26568.25 / 26593.25** |
+| Stop raised 4 ticks | 26567.25 / 26598.25 | 26567.25 / 26598.25 |
+| Target raised 8 ticks | 26567.25 / 26600.25 | 26567.25 / 26600.25 |
+
+Both later edits worked on the original destination bracket IDs. The initial mismatch was observed before either edit. TD again logged protection-refused warnings despite the original fallback legs remaining active. Refreshed Orders showed all five EXIT / OK, consistent with actual fills. Mappings were still logged closed before native exit completion; failed-exit reporting/recovery remains untested.
+
+Across the two 4.65.2 / 8.4 rounds: **10/10 copied closes filled on the first attempt, 20 extra protective orders were rejected across 10/10 entries, and 2/2 distinct-level initial-copy checks failed.** Each round's later stop and target edits passed. This is repeated evidence on one installation, not a general reliability estimate.
+
+After the second repeat, all 50 new orders were terminal (20 Filled, 20 Cancelled, 10 Rejected). Both accounts were flat; copying OFF; the synthetic feed disconnected; incoming OIF and TD command folders empty. The entry allowance was restored from 14 to 2 with counter **14 retained**. Other guard settings were unchanged; source ATM selection restored to None, DAY, quantity 1.
+
+[Second-repeat sanitized log excerpts](evidence/retest-4.65.2-repeat-2-excerpts.txt) contain 271 selected lines with original source line references. Raw logs and database copy remain private. No new email was sent as part of this repeat.

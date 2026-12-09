@@ -2,6 +2,8 @@
 
 A simulation-only reproduction report for Trade Dispensary support.
 
+**Second complete repeat, December 9:** the same result recurred. Across both 4.65.2 / 8.4 rounds, 10/10 copied closes filled first try, while all 10 entries produced rejected extra protection legs and both distinct-level initial-copy checks failed. [Repeat details](RETEST-4.65.2.md#second-complete-repeat-december-9-at-1416-1423-et).
+
 **Latest retest, 2026-12-09:** TD **4.65.2** / Add-On **8.4** completed four baseline copied closes plus a fifth diagnostic close without retries or manual cleanup. Initial stop/target copying still produced two rejected extra legs per entry; a distinct-level test confirmed stale fallback prices until a later edit. Later stop and target edits copied correctly. Both accounts flat, copying OFF. [Read the latest results](RETEST-4.65.2.md). Failed-close reporting/recovery was not exercised in this successful-close retest.
 
 **Updated-build retest, 2026-12-08:** TD **4.64.2** and Add-On **8.2** were verified and tested in four further sim runs. Every first copied close was rejected; one retry filled and three required independent cleanup. The Add-On now returns errors, but TD still showed EXIT OK and retired the mappings. Both accounts were left flat, copying OFF. [Read the updated-build results](RETEST-4.64.2.md).
