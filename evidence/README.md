@@ -22,3 +22,12 @@ The public repository is standalone. It does not copy the private trading-plan r
 ## Updated-build retest
 
 [retest-4.64.2-excerpts.txt](retest-4.64.2-excerpts.txt) covers the later four-run TD 4.64.2 / Add-On 8.2 session. Its native source is `log.20261208.00005.txt`; its TD source is `trade_dispensary.log`. A private snapshot of both source files was retained after cleanup. The same redaction rules apply, with local NT paths replaced by `[NT_USER_DIR]`. Placeholder numbering is local to the retest file. UI results were observed directly during the tests; the excerpts independently support fills, rejections, cancellation chronology, acknowledgement changes, mapping retirement and final guard restoration.
+
+## TD 4.65.2 / Add-On 8.4 retest
+
+[retest-4.65.2-excerpts.txt](retest-4.65.2-excerpts.txt) contains 270 selected lines covering the five December 9 sim runs and guard restoration. Native source: `log.20261209.00001.txt`; TD source: `trade_dispensary.log`. Raw snapshots and the database copy remain private. The same redaction rules apply; placeholder numbering is local to this file. UI observations were read directly during the tests and checked against native order events.
+
+Private source snapshot SHA-256 values (for provenance, not vendor release verification):
+
+- `log.20261209.00001.txt`: `38324f9b66aacfb40c866b652b4af80eb7e2a99c5c5bc810b518b3772917661e`
+- `trade_dispensary.log`: `2c8bee01b05386a6d9a77339722ffd6a7df569df4e59fed0f21f82fff7de761b`

@@ -2,6 +2,8 @@
 
 A simulation-only reproduction report for Trade Dispensary support.
 
+**Latest retest, 2026-12-09:** TD **4.65.2** / Add-On **8.4** completed four baseline copied closes plus a fifth diagnostic close without retries or manual cleanup. Initial stop/target copying still produced two rejected extra legs per entry; a distinct-level test confirmed stale fallback prices until a later edit. Later stop and target edits copied correctly. Both accounts flat, copying OFF. [Read the latest results](RETEST-4.65.2.md). Failed-close reporting/recovery was not exercised in this successful-close retest.
+
 **Updated-build retest, 2026-12-08:** TD **4.64.2** and Add-On **8.2** were verified and tested in four further sim runs. Every first copied close was rejected; one retry filled and three required independent cleanup. The Add-On now returns errors, but TD still showed EXIT OK and retired the mappings. Both accounts were left flat, copying OFF. [Read the updated-build results](RETEST-4.64.2.md).
 
 **Observed on 2026-12-08:** Trade Dispensary copied a one-contract MNQ entry from Sim101 to Sim102. When Sim101 was closed, the Sim102 `TD close` order was rejected. Its brackets were cancelled, leaving the destination long one contract. The Add-On nevertheless replied `OK|Closed ... now flat`, and TD's Orders page showed `EXIT OK`.
@@ -19,7 +21,7 @@ A simulation-only reproduction report for Trade Dispensary support.
 | Source action | Manual Buy Bid limit with ATM; then native Basic Entry Close |
 | Account type | Local simulation only |
 
-## What needs review
+## Original findings (4.64.1)
 
 1. **Rejected copied close:** NinjaTrader reported `Exceeds account's maximum position quantity.` A native Basic Entry Close on Sim102 later succeeded under unchanged native limits.
 2. **Incorrect success reporting and bookkeeping:** The Add-On claimed flat and TD closed its mapping without a successful destination exit. This is independently wrong even if the order rejection itself is valid native risk enforcement.
@@ -32,6 +34,7 @@ The copied close was rejected while destination bracket cancellation was still p
 - [Reproduction setup and steps](REPRODUCTION.md)
 - [Four-run results and event chronology](RESULTS.md)
 - [4.64.2 / 8.2 retest results](RETEST-4.64.2.md)
+- [4.65.2 / 8.4 retest results and remaining protection issue](RETEST-4.65.2.md)
 - [Sanitized log excerpts](evidence/sanitized-excerpts.txt)
 - [Evidence provenance and redaction](evidence/README.md)
 - [Suggested corrected-build verification](VERIFICATION.md)
@@ -39,7 +42,7 @@ The copied close was rejected while destination bracket cancellation was still p
 
 This is a manual reproduction package, not a standalone executable test or a replacement copier. It contains no vendor binaries, credentials, raw log files, strategy code, or live account details. No external trading strategy is needed to reproduce the tested path.
 
-## Final state
+## Original test final state
 
 Each leftover Sim102 position was independently flattened. After the four tests, all 36 test orders were terminal: 16 Filled, 16 Cancelled and 4 Rejected. Both accounts were flat, incoming OIF and pending command folders had no pending files, and the copy rule was OFF.
 

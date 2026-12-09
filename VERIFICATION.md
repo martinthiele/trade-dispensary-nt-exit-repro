@@ -2,6 +2,8 @@
 
 These are proposed acceptance checks, not completed tests or an implementation prescription. Vendor guidance is needed on the supported close path.
 
+**Latest status, December 9:** On **4.65.2 / 8.4**, all four baseline copied closes and a fifth diagnostic close filled on their first attempt. Initial source-level protection still failed: ten extra stop/target orders rejected, and distinct source prices did not reach the destination until a later edit. Later individual stop and target edits passed on one trade. Rejected-close reporting/recovery, shorts, triggered exits and partial exits remain untested. See [latest retest](RETEST-4.65.2.md).
+
 **Retest status:** Four further long manual-close runs on 4.64.2 / 8.2 did not meet acceptance: all first closes were rejected; one retry recovered, three required native cleanup, and all four UI exits remained OK. See [the retest evidence](RETEST-4.64.2.md). The additional cases below remain untested unless explicitly documented there.
 
 Keep the route limited to Sim101 -> Sim102, quantity 1, with native maximum order and position sizes still 1. Record the exact TD/Add-On/NT versions and feed type. Preserve trade history and report any deliberate test-setting changes.
@@ -18,8 +20,8 @@ Keep the route limited to Sim101 -> Sim102, quantity 1, with native maximum orde
 | Early source MODIFY before mapping save | Update retained or serialized and applied after entry mapping is established |
 | Source levels differ from fallback | Actual destination stop/target equal the intended source levels, not merely fallback distances |
 
-For the last case, for example, use a 32/48-tick source ATM against the unchanged 10/15-point TD fallback. This is a proposed diagnostic variation; the four recorded runs all used 40/60 ticks.
+For the last case, the December 9 retest used a 48/80-tick source ATM against the unchanged 10/15-point fallback. Initial copying failed; repeat that distinct-level check after a vendor correction. Earlier baseline runs used 40/60 ticks.
 
 Record source/destination fills, order IDs, cancellation acknowledgements, rejection/timeout details, mapping lifecycle and final native position. A submitted command, green status, or source account being flat alone is not a successful destination close.
 
-Finish each case with independent native position/order inspection. On failure, disable copying and flatten the simulation destination directly before another case. No live rollout is supported by these four failed reproduction tests.
+Finish each case with independent native position/order inspection. On failure, disable copying and flatten the simulation destination directly before another case. Live rollout remains unsupported while initial protection copying and the other acceptance cases are unresolved.
