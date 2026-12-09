@@ -2,6 +2,8 @@
 
 A simulation-only reproduction report for Trade Dispensary support.
 
+**Updated-build retest, 2026-12-08:** TD **4.64.2** and Add-On **8.2** were verified and tested in four further sim runs. Every first copied close was rejected; one retry filled and three required independent cleanup. The Add-On now returns errors, but TD still showed EXIT OK and retired the mappings. Both accounts were left flat, copying OFF. [Read the updated-build results](RETEST-4.64.2.md).
+
 **Observed on 2026-12-08:** Trade Dispensary copied a one-contract MNQ entry from Sim101 to Sim102. When Sim101 was closed, the Sim102 `TD close` order was rejected. Its brackets were cancelled, leaving the destination long one contract. The Add-On nevertheless replied `OK|Closed ... now flat`, and TD's Orders page showed `EXIT OK`.
 
 **Reproduced in all three requested repeat tests, as well as the original test: four observed failures on one installation.** The original used delayed provider data; the three repeats used NinjaTrader's built-in Simulated Data Feed. This is evidence for these configurations, not a claim that all users or all exits are affected.
@@ -29,6 +31,7 @@ The copied close was rejected while destination bracket cancellation was still p
 
 - [Reproduction setup and steps](REPRODUCTION.md)
 - [Four-run results and event chronology](RESULTS.md)
+- [4.64.2 / 8.2 retest results](RETEST-4.64.2.md)
 - [Sanitized log excerpts](evidence/sanitized-excerpts.txt)
 - [Evidence provenance and redaction](evidence/README.md)
 - [Suggested corrected-build verification](VERIFICATION.md)
@@ -40,4 +43,4 @@ This is a manual reproduction package, not a standalone executable test or a rep
 
 Each leftover Sim102 position was independently flattened. After the four tests, all 36 test orders were terminal: 16 Filled, 16 Cancelled and 4 Rejected. Both accounts were flat, incoming OIF and pending command folders had no pending files, and the copy rule was OFF.
 
-The temporary daily-entry allowance was restored from 4 to 2 without resetting the counter. The original data connection was restored after the synthetic tests. No real or funded account was traded. The installed software remains unchanged; this report does not claim a fix.
+The temporary daily-entry allowance was restored from 4 to 2 without resetting the counter. The original data connection was restored after the original synthetic tests. No real or funded account was traded. The original report involved no software changes; the later vendor update and its failed acceptance test are documented separately in [the retest](RETEST-4.64.2.md).

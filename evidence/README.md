@@ -18,3 +18,7 @@ Redaction:
 These are transformed, selected excerpts, not unedited raw logs. Raw logs and vendor binaries are not distributed. The UI observations in RESULTS.md were read directly during each run; no screenshot of unrelated applications is included.
 
 The public repository is standalone. It does not copy the private trading-plan repository's files, history or strategy.
+
+## Updated-build retest
+
+[retest-4.64.2-excerpts.txt](retest-4.64.2-excerpts.txt) covers the later four-run TD 4.64.2 / Add-On 8.2 session. Its native source is `log.20261208.00005.txt`; its TD source is `trade_dispensary.log`. A private snapshot of both source files was retained after cleanup. The same redaction rules apply, with local NT paths replaced by `[NT_USER_DIR]`. Placeholder numbering is local to the retest file. UI results were observed directly during the tests; the excerpts independently support fills, rejections, cancellation chronology, acknowledgement changes, mapping retirement and final guard restoration.

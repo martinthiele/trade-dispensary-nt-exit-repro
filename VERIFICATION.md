@@ -2,6 +2,8 @@
 
 These are proposed acceptance checks, not completed tests or an implementation prescription. Vendor guidance is needed on the supported close path.
 
+**Retest status:** Four further long manual-close runs on 4.64.2 / 8.2 did not meet acceptance: all first closes were rejected; one retry recovered, three required native cleanup, and all four UI exits remained OK. See [the retest evidence](RETEST-4.64.2.md). The additional cases below remain untested unless explicitly documented there.
+
 Keep the route limited to Sim101 -> Sim102, quantity 1, with native maximum order and position sizes still 1. Record the exact TD/Add-On/NT versions and feed type. Preserve trade history and report any deliberate test-setting changes.
 
 | Case | Required observation |
