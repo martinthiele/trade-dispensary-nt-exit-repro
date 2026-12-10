@@ -1,5 +1,18 @@
 # Evidence provenance
 
+## TD 4.66.0 / Add-On 8.5 two-round retest
+
+[retest-4.66.0-excerpts.txt](retest-4.66.0-excerpts.txt) contains 736 selected lines from the December 10 twelve-case session, including both short scenarios and two cancelled unfilled source attempts. Native source: `log.20261210.00000.txt`; TD source: `trade_dispensary.log`. Times are America/New_York; prefix line numbers refer to private source snapshots captured after cleanup. Identifier placeholders are consistent within this file. Native order states, quantities, prices, rejection wording and TD response/mapping timing are preserved.
+
+Raw snapshots and the integrity-checked SQLite snapshot remain private. Final database checks independently confirmed twelve closed mappings, twelve entry and twelve exit records marked filled, six modify errors, copying OFF, the restored two-entry cap and preserved counter of twelve. Database timestamps are UTC, five hours ahead of the displayed local test times. Final UI status was inspected directly; raw screenshots containing other application content are not distributed.
+
+Private source snapshot SHA-256 values (provenance only, not vendor release verification):
+
+- `log.20261210.00000.txt`: `ccf707a3513f4927771fcaa94777bbcf3e536a32563b7229ddb07aa24187c832`
+- `trade_dispensary.log`: `cfd70ef96615046839bd290bf557541aad42a7d7c9ca71ece93c022fd373a413`
+
+## Original December 8 session
+
 The accompanying [sanitized excerpts](sanitized-excerpts.txt) are selected from the local NT and TD logs for the four observed simulation runs on 2026-12-08.
 
 Original sources:

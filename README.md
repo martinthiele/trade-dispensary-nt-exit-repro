@@ -2,9 +2,11 @@
 
 A simulation-only reproduction report for Trade Dispensary support.
 
+**Latest, December 10 — TD 4.66.0 / Add-On 8.5:** two complete rounds including shorts are finished. All ten long closes passed first try; distinct long initial protection and later edits passed twice. Extra protective orders disappeared. Both shorts still retained fallback stop/target prices, failed later edits, and rejected the first copied close. Automatic recovery flattened both; premature success/mapping retirement remains observable. Both accounts flat, copying OFF. [Full results and short reproduction steps](RETEST-4.66.0.md) · [Sanitized logs](evidence/retest-4.66.0-excerpts.txt).
+
 **Second complete repeat, December 9:** the same result recurred. Across both 4.65.2 / 8.4 rounds, 10/10 copied closes filled first try, while all 10 entries produced rejected extra protection legs and both distinct-level initial-copy checks failed. [Repeat details](RETEST-4.65.2.md#second-complete-repeat-december-9-at-1416-1423-et).
 
-**Latest retest, 2026-12-09:** TD **4.65.2** / Add-On **8.4** completed four baseline copied closes plus a fifth diagnostic close without retries or manual cleanup. Initial stop/target copying still produced two rejected extra legs per entry; a distinct-level test confirmed stale fallback prices until a later edit. Later stop and target edits copied correctly. Both accounts flat, copying OFF. [Read the latest results](RETEST-4.65.2.md). Failed-close reporting/recovery was not exercised in this successful-close retest.
+**Previous retest, 2026-12-09:** TD **4.65.2** / Add-On **8.4** completed four baseline copied closes plus a fifth diagnostic close without retries or manual cleanup. Initial stop/target copying still produced two rejected extra legs per entry; a distinct-level test confirmed stale fallback prices until a later edit. Later stop and target edits copied correctly. Both accounts flat, copying OFF. [Read the latest results](RETEST-4.65.2.md). Failed-close reporting/recovery was not exercised in this successful-close retest.
 
 **Updated-build retest, 2026-12-08:** TD **4.64.2** and Add-On **8.2** were verified and tested in four further sim runs. Every first copied close was rejected; one retry filled and three required independent cleanup. The Add-On now returns errors, but TD still showed EXIT OK and retired the mappings. Both accounts were left flat, copying OFF. [Read the updated-build results](RETEST-4.64.2.md).
 
@@ -37,6 +39,7 @@ The copied close was rejected while destination bracket cancellation was still p
 - [Four-run results and event chronology](RESULTS.md)
 - [4.64.2 / 8.2 retest results](RETEST-4.64.2.md)
 - [4.65.2 / 8.4 retest results and remaining protection issue](RETEST-4.65.2.md)
+- [4.66.0 / 8.5 two-round retest including short failures](RETEST-4.66.0.md)
 - [Sanitized log excerpts](evidence/sanitized-excerpts.txt)
 - [Evidence provenance and redaction](evidence/README.md)
 - [Suggested corrected-build verification](VERIFICATION.md)
