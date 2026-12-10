@@ -2,7 +2,9 @@
 
 These are proposed acceptance checks, not completed tests or an implementation prescription. Vendor guidance is needed on the supported close path.
 
-**Latest, December 10:** Two rounds on **4.66.0 / 8.5** completed twelve cases. Ten long entries/exits and both distinct-long initial/later protection checks passed without native rejections. Both shorts failed initial and later source-price copying and rejected their first copied close; automatic recovery flattened them. Premature mapping retirement and success logging remain observable. No duplicate protection orders were submitted. [Results and exact short reproduction steps](RETEST-4.66.0.md).
+**Post-PC-reboot repeat:** two additional rounds on December 10 reproduced the same long passes and short protection/first-close failures. Both shorts recovered automatically; premature success persisted. The reboot did not satisfy acceptance. [New results and logs](RETEST-4.66.0-POST-REBOOT.md).
+
+**Earlier December 10:** Two rounds on **4.66.0 / 8.5** completed twelve cases. Ten long entries/exits and both distinct-long initial/later protection checks passed without native rejections. Both shorts failed initial and later source-price copying and rejected their first copied close; automatic recovery flattened them. Premature mapping retirement and success logging remain observable. No duplicate protection orders were submitted. [Results and exact short reproduction steps](RETEST-4.66.0.md).
 
 Next corrected-build acceptance must repeat both distinct short cases under unchanged 1/1 native caps, verify exact source prices on the original destination legs, obtain clean copied closes, and retain pending/failure state until native position confirmation. Triggered and partial exits, reconnects and unresolved recovery still need separate tests. Eventual automatic flattening alone does not pass the clean-close check.
 

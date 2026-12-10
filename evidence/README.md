@@ -1,5 +1,16 @@
 # Evidence provenance
 
+## Post-PC-reboot 4.66.0 / 8.5 repeat
+
+[retest-4.66.0-post-reboot-excerpts.txt](retest-4.66.0-post-reboot-excerpts.txt) contains 742 selected lines for the twelve additional cases at 09:33–09:55 ET on December 10, plus three cancelled unfilled source limits. Native source: `log.20261210.00001.txt`; TD source: `trade_dispensary.log`. Times are America/New_York; original line numbers and consistently replaced identifiers are retained. The same redaction policy applies. Earlier run evidence is unchanged.
+
+Private raw snapshots and an integrity-checked SQLite snapshot were retained after cleanup. Native checks found 102 terminal orders (48 filled, 51 cancelled, 3 rejected), exactly two destination protective IDs per completed case, and both accounts flat. Database checks found twelve new closed mappings, twelve entries and twelve exits marked filled, six modify errors, copying OFF, entry cap 2 and preserved session count 24. Database timestamps are UTC (five hours ahead of the local log/UI times); queries were bounded to this post-reboot run. Exit status alone was not treated as proof of a native fill. UI cleanup also confirmed no connected feed and source ATM None / DAY.
+
+Private source snapshot SHA-256 values (provenance only):
+
+- `log.20261210.00001.txt`: `b87615abac4a0150664d82a5a7307a3b581aa333c20e0f0dc465a4e180358ed4`
+- `trade_dispensary.log`: `a24303af4935aae9fdc0ad328a2441ec2f7714ddd6d44865c2870bcff0800771`
+
 ## TD 4.66.0 / Add-On 8.5 two-round retest
 
 [retest-4.66.0-excerpts.txt](retest-4.66.0-excerpts.txt) contains 736 selected lines from the December 10 twelve-case session, including both short scenarios and two cancelled unfilled source attempts. Native source: `log.20261210.00000.txt`; TD source: `trade_dispensary.log`. Times are America/New_York; prefix line numbers refer to private source snapshots captured after cleanup. Identifier placeholders are consistent within this file. Native order states, quantities, prices, rejection wording and TD response/mapping timing are preserved.
