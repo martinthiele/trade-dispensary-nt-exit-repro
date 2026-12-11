@@ -2,7 +2,9 @@
 
 A simulation-only reproduction report for Trade Dispensary support.
 
-**Latest — TD 4.68.0 / Add-On 8.6, December 10:** two rounds before the PC reboot and two after it passed **24/24 entry/protection/close cases, including four shorts**, with zero native rejections. Initial protection and later stop/target edits copied correctly; all closes filled first try. **Premature mapping closure and pipeline success remain observable; failure recovery was not exercised.** Both sim accounts flat, copying OFF, feed disconnected, original guard settings restored. [Post-reboot results and reproduction](RETEST-4.68.0-POST-REBOOT.md) · [Pre-reboot comparison](RETEST-4.68.0.md) · [Post-reboot sanitized logs](evidence/retest-4.68.0-post-reboot-excerpts.txt).
+**Latest test — December 10, 22:26–22:31 ET, TD 4.68.0 / Add-On 8.6:** five additional 5-MNQ scale-out sequences produced **three passes and two failures**. Fixed sizing closed all five at TP1 instead of three. With ×1 sizing, long/short TP2 paths and long BE-stop passed, but the short BE-stop and copied close both filled, opening an unintended long two-contract destination position. The Add-On then falsely reported flat. Independently recovered; both accounts flat, copying OFF, original settings restored, feed disconnected. Remaining exposure tests blocked. [Detailed findings and reproduction](SCALE-OUT-4.68.0.md) · [Sanitized logs](evidence/scale-out-4.68.0-excerpts.txt). Each failing variant has been observed once so far; no failure rate or confirmed internal cause is claimed.
+
+**Earlier — TD 4.68.0 / Add-On 8.6, December 10:** two rounds before the PC reboot and two after it passed **24/24 entry/protection/manual-close cases, including four shorts**, with zero native rejections. Initial protection and later stop/target edits copied correctly; all manual closes filled first try. **Premature mapping closure and pipeline success remained observable; triggered-stop races were outside that matrix.** [Post-reboot results and reproduction](RETEST-4.68.0-POST-REBOOT.md) · [Pre-reboot comparison](RETEST-4.68.0.md) · [Post-reboot sanitized logs](evidence/retest-4.68.0-post-reboot-excerpts.txt).
 
 **Earlier 4.66.0 post-PC-reboot repeat, December 10, 09:33–09:55 ET:** two additional rounds reproduced the same result. Ten long cases passed; both shorts failed initial/later protection copying and rejected their first copied close, then recovered automatically. Premature success/mapping retirement persisted. All 102 native orders terminal, both sim accounts flat, copying OFF, feed disconnected, original entry cap restored. Across all four 4.66.0 / 8.5 rounds: 20 clean long closes; four short first-close and protection failures. [Post-reboot results](RETEST-4.66.0-POST-REBOOT.md) · [Sanitized logs](evidence/retest-4.66.0-post-reboot-excerpts.txt).
 
@@ -39,6 +41,7 @@ The copied close was rejected while destination bracket cancellation was still p
 
 ## Review package
 
+- [Five-MNQ scale-out and short stop/close race](SCALE-OUT-4.68.0.md)
 - [Reproduction setup and steps](REPRODUCTION.md)
 - [Four-run results and event chronology](RESULTS.md)
 - [4.68.0 / 8.6 post-PC-reboot repeat](RETEST-4.68.0-POST-REBOOT.md)

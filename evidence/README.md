@@ -1,5 +1,9 @@
 # Evidence provenance
 
+## Five-MNQ scale-out, December 10 at 22:26–22:31 ET
+
+[scale-out-4.68.0-excerpts.txt](scale-out-4.68.0-excerpts.txt) contains 522 selected events for five additional sequences: three passed, fixed-size TP1 and short BE-stop/copy-close race failed. Original native/TD filenames and line numbers are preserved. Unlike the earlier excerpts, a small whitelist of webhook trade fields is included to establish source exit quantity and remaining position. Raw payloads, account metadata, balances, credentials, local paths and unrelated records remain excluded; identifiers are consistently replaced. See [the dated report](../SCALE-OUT-4.68.0.md) for reproduction, exact race chronology, limitations and private snapshot hashes. Each failing variant has been observed once so far; this evidence is prepared for vendor review.
+
 ## Post-PC-reboot 4.66.0 / 8.5 repeat
 
 [retest-4.66.0-post-reboot-excerpts.txt](retest-4.66.0-post-reboot-excerpts.txt) contains 742 selected lines for the twelve additional cases at 09:33–09:55 ET on December 10, plus three cancelled unfilled source limits. Native source: `log.20261210.00001.txt`; TD source: `trade_dispensary.log`. Times are America/New_York; original line numbers and consistently replaced identifiers are retained. The same redaction policy applies. Earlier run evidence is unchanged.
