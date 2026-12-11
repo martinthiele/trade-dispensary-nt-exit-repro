@@ -1,5 +1,11 @@
 # Evidence provenance
 
+## TD 4.70.0 / Add-On 8.7, December 11
+
+[scale-out-4.70.0-excerpts.txt](scale-out-4.70.0-excerpts.txt) contains **1,066 selected events** from ten five-MNQ sequences. All ten execution paths passed; partial-exit confirmation was premature in all ten. Full-exit confirmation followed native flat in all ten. [Timing CSV](scale-out-4.70.0-timing.csv) and [reconciliation JSON](scale-out-4.70.0-reconciliation.json) provide per-case timestamps and checks; [manifest](scale-out-4.70.0-manifest.json) records file and private source-snapshot hashes. Manifest bundle paths are relative to the repository root.
+
+Native source: `log.20261211.00000.txt`; TD source: `trade_dispensary.log`. Original file/line references and consistently replaced IDs are retained. A whitelist of webhook trade fields establishes source quantities and remaining positions. Raw payloads, account metadata, balances, credentials, local paths and unrelated records are excluded. Native timestamps use a colon before milliseconds, TD a dot; both are America/New_York on the same PC. Raw logs and database snapshots remain private. [Full report and reproduction](../SCALE-OUT-4.70.0.md).
+
 ## Five-MNQ scale-out, December 10 at 22:26–22:31 ET
 
 [scale-out-4.68.0-excerpts.txt](scale-out-4.68.0-excerpts.txt) contains 522 selected events for five additional sequences: three passed, fixed-size TP1 and short BE-stop/copy-close race failed. Original native/TD filenames and line numbers are preserved. Unlike the earlier excerpts, a small whitelist of webhook trade fields is included to establish source exit quantity and remaining position. Raw payloads, account metadata, balances, credentials, local paths and unrelated records remain excluded; identifiers are consistently replaced. See [the dated report](../SCALE-OUT-4.68.0.md) for reproduction, exact race chronology, limitations and private snapshot hashes. Each failing variant has been observed once so far; this evidence is prepared for vendor review.

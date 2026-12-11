@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-11",
+  "timezone": "America/New_York",
+  "versions": {
+    "TD": "4.70.0",
+    "Add-On": "8.7"
+  },
+  "installed_binaries": [
+    {
+      "file": "TradeDispensary.exe",
+      "sha256": "a3a62d2bf210273cad34cf3239e88e334476d8040deebbc55a4b87c11deaeb63"
+    },
+    {
+      "file": "NinjaTraderAddOn.zip",
+      "sha256": "b977263c57aadae9331df969085c9da1fc01e519ab064f3a35016ae502e9a89c"
+    },
+    {
+      "file": "NinjaTraderAddOn.dll",
+      "sha256": "d0b9029bbbdf31451fb3e9f9d879b33b6baa3d3bf4dd69f5e3c4a7e85765d813"
+    }
+  ],
+  "private_raw_log_hashes": [
+    {
+      "file": "log.20261211.00000.txt",
+      "size": 165487,
+      "sha256": "b08c2840fe40134230dbdd3aa0e1aed49b8bd30f1360652d341d5fe0c64d7cde"
+    },
+    {
+      "file": "trade_dispensary.log",
+      "size": 2028449,
+      "sha256": "60c88035edfd3578c0670a09c795c492b05d24bc9de6b7645c2346225ba9bd3b"
+    }
+  ],
+  "bundle_files": [
+    {
+      "file": "SCALE-OUT-4.70.0.md",
+      "sha256": "7758b4a7c0085e13b6789a8a482fbf070b8b6889e367e200cc95240beb4a431a",
+      "bytes": 8745
+    },
+    {
+      "file": "evidence/scale-out-4.70.0-excerpts.txt",
+      "sha256": "029b4ccd85c411c0eee4bea4c07d4beb9249ee135044b4b9ec3b589cddaa7bec",
+      "bytes": 253455
+    },
+    {
+      "file": "evidence/scale-out-4.70.0-timing.csv",
+      "sha256": "66ff4cf852f260fec905c7fe3e0a1266e0079d0c6b0491baf9cd16722f9afad1",
+      "bytes": 3856
+    },
+    {
+      "file": "evidence/scale-out-4.70.0-reconciliation.json",
+      "sha256": "03c0647c8d33799c0899c1a305663829d25876f54866f31503f3c2d066abd07c",
+      "bytes": 11112
+    }
+  ]
+}

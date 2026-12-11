@@ -1,5 +1,17 @@
 # Suggested verification for a corrected build
 
+## Current status — December 11, TD 4.70.0 / Add-On 8.7
+
+The [ten-case scale-out retest](SCALE-OUT-4.70.0.md) passed all execution checks, including Fixed 5 proportional TP1 exits and repeated short BE-stop races. Full-close pending/confirmed reporting passed. **Partial-exit reporting remains open:** all ten TP1 pipelines reported confirmed before the native destination fill.
+
+The next targeted check is to repeat that exact matrix after a reporting correction and require the partial-exit pipeline to remain pending until the reduction is confirmed. Preserve the passing execution behavior: 5 → 2 → 0, stop resizing, source BE propagation and no duplicate close or reversal. Use only Sim101/Sim102 and leave copying off between tests and afterward.
+
+This run used source native targets with Copy TP OFF, manual BE and synthetic External Data Feed. The earlier 24/24 initial/later stop-and-target/manual-close checks apply to 4.68.0 / 8.6; they were not rerun as that full matrix on 4.70.0. Reconnects, duplicate signals, controlled failures, guard-while-exposed, multiple destinations and unattended strategy behavior still require separate acceptance.
+
+## Historical guidance and earlier results
+
+The sections below retain the earlier build-specific findings and proposed checks. They are not the current 4.70.0 result.
+
 These are proposed acceptance checks, not completed tests or an implementation prescription. Vendor guidance is needed on the supported close path.
 
 **Post-PC-reboot repeat:** two additional rounds on December 10 reproduced the same long passes and short protection/first-close failures. Both shorts recovered automatically; premature success persisted. The reboot did not satisfy acceptance. [New results and logs](RETEST-4.66.0-POST-REBOOT.md).

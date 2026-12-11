@@ -1,8 +1,10 @@
-# NinjaTrader copied exit rejected but reported flat
+# NinjaTrader copy-trade regression reports
 
 A simulation-only reproduction report for Trade Dispensary support.
 
-**Latest test — December 10, 22:26–22:31 ET, TD 4.68.0 / Add-On 8.6:** five additional 5-MNQ scale-out sequences produced **three passes and two failures**. Fixed sizing closed all five at TP1 instead of three. With ×1 sizing, long/short TP2 paths and long BE-stop passed, but the short BE-stop and copied close both filled, opening an unintended long two-contract destination position. The Add-On then falsely reported flat. Independently recovered; both accounts flat, copying OFF, original settings restored, feed disconnected. Remaining exposure tests blocked. [Detailed findings and reproduction](SCALE-OUT-4.68.0.md) · [Sanitized logs](evidence/scale-out-4.68.0-excerpts.txt). Each failing variant has been observed once so far; no failure rate or confirmed internal cause is claimed.
+**Latest — December 11, 08:15–08:26 ET, TD 4.70.0 / Add-On 8.7:** all **10/10 five-MNQ trade sequences passed**, including Fixed 5 and ×1 sizing, long/short TP2 and breakeven-stop exits, plus repeated short BE cases. Both accounts followed **5 → 2 → 0** with correct stop resizing and BE moves; no reversals, duplicate exits or rejections. **Full-exit reporting passed all ten checks. Partial exits still reported `1/1 confirmed` 66–101 ms before the native destination fill in all ten cases.** Both sims finished flat, copying OFF, original limits restored and test feed disconnected. [Results and reproduction steps](SCALE-OUT-4.70.0.md) · [Sanitized logs](evidence/scale-out-4.70.0-excerpts.txt) · [Per-case timing](evidence/scale-out-4.70.0-timing.csv). These supervised sim results do not establish readiness for unattended or paid-account copying.
+
+**Earlier — December 10, 22:26–22:31 ET, TD 4.68.0 / Add-On 8.6:** five additional 5-MNQ scale-out sequences produced **three passes and two failures**. Fixed sizing closed all five at TP1 instead of three. With ×1 sizing, long/short TP2 paths and long BE-stop passed, but the short BE-stop and copied close both filled, opening an unintended long two-contract destination position. The Add-On then falsely reported flat. Independently recovered; both accounts flat, copying OFF, original settings restored, feed disconnected. Remaining exposure tests blocked. [Detailed findings and reproduction](SCALE-OUT-4.68.0.md) · [Sanitized logs](evidence/scale-out-4.68.0-excerpts.txt). Each failing variant has been observed once so far; no failure rate or confirmed internal cause is claimed.
 
 **Earlier — TD 4.68.0 / Add-On 8.6, December 10:** two rounds before the PC reboot and two after it passed **24/24 entry/protection/manual-close cases, including four shorts**, with zero native rejections. Initial protection and later stop/target edits copied correctly; all manual closes filled first try. **Premature mapping closure and pipeline success remained observable; triggered-stop races were outside that matrix.** [Post-reboot results and reproduction](RETEST-4.68.0-POST-REBOOT.md) · [Pre-reboot comparison](RETEST-4.68.0.md) · [Post-reboot sanitized logs](evidence/retest-4.68.0-post-reboot-excerpts.txt).
 
@@ -41,6 +43,7 @@ The copied close was rejected while destination bracket cancellation was still p
 
 ## Review package
 
+- [4.70.0 / 8.7: ten execution passes and remaining partial-exit reporting issue](SCALE-OUT-4.70.0.md)
 - [Five-MNQ scale-out and short stop/close race](SCALE-OUT-4.68.0.md)
 - [Reproduction setup and steps](REPRODUCTION.md)
 - [Four-run results and event chronology](RESULTS.md)
