@@ -2,7 +2,9 @@
 
 A simulation-only reproduction report for Trade Dispensary support.
 
-**Latest: post-PC-reboot repeat, December 10, 09:33–09:55 ET:** two additional rounds reproduced the same result. Ten long cases passed; both shorts failed initial/later protection copying and rejected their first copied close, then recovered automatically. Premature success/mapping retirement persisted. All 102 native orders terminal, both sim accounts flat, copying OFF, feed disconnected, original entry cap restored. Across all four 4.66.0 / 8.5 rounds: 20 clean long closes; four short first-close and protection failures. [Post-reboot results](RETEST-4.66.0-POST-REBOOT.md) · [Sanitized logs](evidence/retest-4.66.0-post-reboot-excerpts.txt).
+**Latest — TD 4.68.0 / Add-On 8.6, December 10:** two rounds before the PC reboot and two after it passed **24/24 entry/protection/close cases, including four shorts**, with zero native rejections. Initial protection and later stop/target edits copied correctly; all closes filled first try. **Premature mapping closure and pipeline success remain observable; failure recovery was not exercised.** Both sim accounts flat, copying OFF, feed disconnected, original guard settings restored. [Post-reboot results and reproduction](RETEST-4.68.0-POST-REBOOT.md) · [Pre-reboot comparison](RETEST-4.68.0.md) · [Post-reboot sanitized logs](evidence/retest-4.68.0-post-reboot-excerpts.txt).
+
+**Earlier 4.66.0 post-PC-reboot repeat, December 10, 09:33–09:55 ET:** two additional rounds reproduced the same result. Ten long cases passed; both shorts failed initial/later protection copying and rejected their first copied close, then recovered automatically. Premature success/mapping retirement persisted. All 102 native orders terminal, both sim accounts flat, copying OFF, feed disconnected, original entry cap restored. Across all four 4.66.0 / 8.5 rounds: 20 clean long closes; four short first-close and protection failures. [Post-reboot results](RETEST-4.66.0-POST-REBOOT.md) · [Sanitized logs](evidence/retest-4.66.0-post-reboot-excerpts.txt).
 
 **Earlier December 10 — TD 4.66.0 / Add-On 8.5:** two complete rounds including shorts are finished. All ten long closes passed first try; distinct long initial protection and later edits passed twice. Extra protective orders disappeared. Both shorts still retained fallback stop/target prices, failed later edits, and rejected the first copied close. Automatic recovery flattened both; premature success/mapping retirement remains observable. Both accounts flat, copying OFF. [Full results and short reproduction steps](RETEST-4.66.0.md) · [Sanitized logs](evidence/retest-4.66.0-excerpts.txt).
 
@@ -39,6 +41,8 @@ The copied close was rejected while destination bracket cancellation was still p
 
 - [Reproduction setup and steps](REPRODUCTION.md)
 - [Four-run results and event chronology](RESULTS.md)
+- [4.68.0 / 8.6 post-PC-reboot repeat](RETEST-4.68.0-POST-REBOOT.md)
+- [4.68.0 / 8.6 pre-reboot comparison](RETEST-4.68.0.md)
 - [4.64.2 / 8.2 retest results](RETEST-4.64.2.md)
 - [4.65.2 / 8.4 retest results and remaining protection issue](RETEST-4.65.2.md)
 - [4.66.0 / 8.5 post-PC-reboot repeat](RETEST-4.66.0-POST-REBOOT.md)
